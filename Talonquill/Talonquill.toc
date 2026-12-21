@@ -1,0 +1,18 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: Talonquill
+## Notes: Hunt five enemy types, mark living targets, and track your loot, gold and market estimates.
+## Version: 3.0.1
+## OptionalDeps: Auctionator
+## SavedVariablesPerCharacter: TalonquillDB
+
+Presets.lua
+Tracker.lua
+Actions.lua
+Economy.lua
+Loot.lua
+Style.lua
+Badges.lua
+Journal.lua
+Report.lua
+Panel.lua

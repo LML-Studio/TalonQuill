@@ -1,0 +1,14 @@
+# Loot report
+
+Shift-click the four diamonds or use `/talonquill report`. Click an enemy bar to filter the chart and ledger. Click **All** to clear the filter. Select a column header to sort, then select it again to reverse the order.
+
+- **Gold looted** counts confirmed coin receipts.
+- **Auction est.** uses Auctionator's local price data when available.
+- **Vendor est.** uses NPC sell prices.
+- **Est. total** adds coins to the higher available unit quote for each item multiplied by its quantity. For example, 2g in coins and three items worth 1g each at a vendor or 2g each at auction give an estimated 8g total. No deposits, fees or completed sales are tracked.
+
+The gold line shows cumulative coins. The mint line shows cumulative estimated value. Blue bars indicate relative item volume. Hover a row or interval for details.
+
+The selected period includes logged-in idle time. Reloading preserves the session. The next login starts a new session. **History** retains the last 12 sessions that produced loot. **All time** keeps older totals. Historical valuations can change as current prices change.
+
+Talonquill matches personal loot messages to observed sources. Unconfirmed, ambiguous or late receipts may be skipped. **Reprice** uses cached market data without starting a scan.

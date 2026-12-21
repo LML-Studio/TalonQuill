@@ -1,0 +1,1 @@
+Track five enemy types with custom hotkeys, mark living targets and compare your loot value across hunts.

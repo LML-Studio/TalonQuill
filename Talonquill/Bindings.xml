@@ -1,0 +1,10 @@
+<Bindings>
+    <Binding name="CLICK TalonquillSlot1:LeftButton" header="TALONQUILL" category="Talonquill" />
+    <Binding name="CLICK TalonquillSlot2:LeftButton" category="Talonquill" />
+    <Binding name="CLICK TalonquillSlot3:LeftButton" category="Talonquill" />
+    <Binding name="CLICK TalonquillSlot4:LeftButton" category="Talonquill" />
+    <Binding name="CLICK TalonquillSlot5:LeftButton" category="Talonquill" />
+    <Binding name="CLICK TalonquillFindOrMark:LeftButton" category="Talonquill" />
+    <Binding name="CLICK TalonquillMarkNext:LeftButton" category="Talonquill" />
+    <Binding name="CLICK TalonquillNextEnemy:LeftButton" category="Talonquill" />
+</Bindings>
