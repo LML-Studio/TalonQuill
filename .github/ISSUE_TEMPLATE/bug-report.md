@@ -1,5 +1,6 @@
 ---
-name: Talonquill bug report
+name: TalonQuill bug report
+labels: ["bug"]
 about: Report an issue with targeting, displays, alerts or loot
 title: "[Bug] "
 ---
@@ -16,7 +17,7 @@ Describe the expected and actual behavior.
 
 ## Environment
 
-- Talonquill version
+- TalonQuill version
 - WoW Forever version and build
 - Locale and UI scale
 - Active view and combat or group state

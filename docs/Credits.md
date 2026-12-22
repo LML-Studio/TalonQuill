@@ -1,4 +1,4 @@
-# Talonquill credits
+# TalonQuill credits
 
 The owl, seals and large decorative artwork were generated for this project using ImageGen. The control shapes were built from geometry and the two sound cues were synthesized locally. The gallery uses an offline simulation with sample names, prices and placeholder item icons.
 

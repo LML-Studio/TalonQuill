@@ -1,5 +1,6 @@
 ---
-name: Talonquill feature request
+name: TalonQuill feature request
+labels: ["enhancement"]
 about: Suggest a change to the hunting or loot workflow
 title: "[Feature] "
 ---

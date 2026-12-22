@@ -17,3 +17,16 @@
 | `/talonquill reset` | Restore default size and position |
 
 Click the four diamonds to move forward, right-click to go back and Shift-click to toggle the report. Drag the owl or report heading to move the display, or scroll over it to change size.
+
+## Keyboard bindings
+
+In **Options → Keybindings → Talonquill**, the five **Hunt slot** actions follow the loaded preset. Three additional actions work across the list or cycle nearby enemies. No keys are assigned automatically.
+
+| Binding | Use |
+| --- | --- |
+| Hunt slot 1–5 (find, mark, next) | Advance one step for one enemy name. |
+| Find or mark next (all slots) | Try a mark first. If all observed matches are marked and no request is pending, search the next filled slot. |
+| Mark next (all slots) | Request the next eligible mark. |
+| Cycle to next enemy | Step through nearby enemies, including creatures outside your list. |
+
+[How hunting works](Hunting.md) · [Field guide](Home.md)

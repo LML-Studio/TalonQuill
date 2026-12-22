@@ -9,3 +9,5 @@
 **A drop is missing.** Check the active preset, filter and time range. Personal loot messages and source information must match. Some grouped or delayed drops cannot be identified reliably.
 
 **Reporting a bug.** Include the addon and client versions, locale, view, group and combat state, reproduction steps and observed result. Remove character names and account details from logs and screenshots. Keep full character saves private.
+
+[Reproduced issues](../Known-issues.md) · [File a report](https://github.com/LML-Studio/TalonQuill/issues/new/choose) · [Field guide](Home.md)

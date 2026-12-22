@@ -1,1 +1,1 @@
-Track five enemy types with custom hotkeys, mark living targets and compare your loot value across hunts.
+Watch up to five enemy types, mark living targets with a keypress, and track loot and gold per hour.
