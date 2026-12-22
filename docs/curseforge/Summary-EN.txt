@@ -1,0 +1,1 @@
+Watch up to five enemy types, mark living targets with a keypress, and track loot and gold per hour.

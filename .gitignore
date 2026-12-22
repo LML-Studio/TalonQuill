@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+dist/
+WTF/
+SavedVariables/
+*.lua.bak
+*.zip
+*.log
