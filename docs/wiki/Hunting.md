@@ -20,6 +20,8 @@ Use `/talonquill test` for a delayed sound check. Background playback depends on
 
 | Label | What to do |
 | --- | --- |
+| Empty | Add an exact enemy name in the preset editor. |
+| Locked | Outside combat, check group marking permissions and target eligibility. WoW may also be unable to report which icons are free. |
 | Wait | Allow time for a pending marker request. |
 | Retry | Check your group role and whether WoW confirmed the last mark. |
 | Full | All eight known markers are occupied. Follow the personal number. |

@@ -9,10 +9,10 @@
 
 <p align="center">
   <strong><a href="https://github.com/LML-Studio/TalonQuill/wiki">Explore the illustrated field guide</a></strong><br>
-  <a href="https://github.com/LML-Studio/TalonQuill/releases">Releases</a> &nbsp; ◆ &nbsp;
-  <a href="docs/wiki/Getting-started.md">Install</a> &nbsp; ◆ &nbsp;
-  <a href="docs/wiki/Commands.md">Commands</a> &nbsp; ◆ &nbsp;
-  <a href="docs/Gallery.md">Gallery</a> &nbsp; ◆ &nbsp;
+  <a href="https://github.com/LML-Studio/TalonQuill/releases">Releases</a> ◆
+  <a href="docs/wiki/Getting-started.md">Install</a> ◆
+  <a href="docs/wiki/Commands.md">Commands</a> ◆
+  <a href="docs/Gallery.md">Gallery</a> ◆
   <a href="https://github.com/LML-Studio/TalonQuill/issues">Issues</a>
 </p>
 
