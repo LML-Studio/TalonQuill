@@ -43,7 +43,7 @@ The runner uses Python assertions. Remove optimization flags and unset `PYTHONOP
 
 The 3.0.1 baseline passed **135 of 135 existing scenarios** on Windows with Python 3.12.10 and Lupa 2.8. Four additional issue reproductions below fail separately on this version. Live WoW validation remains open.
 
-[GitHub Actions](../.github/workflows/checks.yml) checks the inventory, local links and a new installable archive, then runs the baseline suite on Linux. It excludes the four failing probes. An Actions pass does not indicate that these issues are resolved. See the [issue register](Known-issues.md) and [release checks](Release.md).
+[GitHub Actions](../.github/workflows/checks.yml) checks the inventory, local links and a new installable archive, then runs the baseline suite on Linux. It excludes the four [failing probes](Known-issues.md). An Actions pass does not indicate that these issues are resolved. See the [issue register](Known-issues.md) and [release checks](Release.md).
 
 | Behavior under test | Cases | Test source |
 | --- | ---: | --- |

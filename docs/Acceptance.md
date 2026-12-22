@@ -57,6 +57,10 @@ Issue link / retest revision and result
 
 [Report a problem](https://github.com/LML-Studio/TalonQuill/issues/new/choose) · [Troubleshooting](wiki/Troubleshooting.md)
 
+## Artifact check
+
+The staged 3.0.1 ZIP was downloaded from GitHub into a clean directory. CRC, exact filenames, the 32 file contents and the [recorded SHA-256](Release.md) matched. All 135 baseline checks passed on that extraction. This verifies the package. Public release availability and native play are separate checks.
+
 ## Before leaving preview
 
 The preview is for testers. Use the following order for triage. Roles describe who should verify a fix. They do not assign a contributor.

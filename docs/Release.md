@@ -6,7 +6,7 @@
 
 | Property | Recorded value |
 | --- | --- |
-| Installable asset | [Talonquill-3.0.1.zip](https://github.com/LML-Studio/TalonQuill/releases/download/v3.0.1/Talonquill-3.0.1.zip) |
+| Installable asset | `Talonquill-3.0.1.zip` · [Release availability](https://github.com/LML-Studio/TalonQuill/releases) |
 | Size | 3,972,753 bytes |
 | SHA-256 | `b7fb633bd6374a6fef8e6b7075b8f651c3565c4c10c992e52e14e5eed0a69dc8` |
 | Target | World of Warcraft Forever 1.60.1 · Interface 16001 · camelot |
@@ -14,7 +14,7 @@
 | Contents | 10 Lua files, one manifest, one binding XML, one README, 12 textures, two sounds, three fonts and two license notices |
 | Evidence | [Per-file hashes](Contents.sha256) · [Known issues](Known-issues.md) · [Release notes](../CHANGELOG.md) |
 
-The GitHub source archives include documentation and tooling. Use the named installable asset for the addon manager or manual installation. It contains just the addon folder. A manual extraction must yield exactly one top-level Talonquill directory containing Talonquill.toc.
+The [source folder](../Talonquill) works independently of the ZIP. The GitHub source archives include documentation and tooling. Use the named installable asset for the addon manager or manual installation. It contains just the addon folder. A manual extraction must yield exactly one top-level Talonquill directory containing Talonquill.toc.
 
 ## Check a download
 
