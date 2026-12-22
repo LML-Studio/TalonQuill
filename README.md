@@ -1,30 +1,30 @@
 <h1 align="center">
-  <img src="docs/images/TalonQuill.png" width="100%" alt="TalonQuill for World of Warcraft Forever â€” Find your target. Know your haul.">
+  <img src="docs/images/TalonQuill.png" width="100%" alt="TalonQuill for World of Warcraft Forever — Find your target. Know your haul.">
 </h1>
 
 <p align="center">
-  <strong>Forever 1.60.1 Â· Preview for testers</strong> &nbsp; Â· &nbsp; 135 baseline checks passed &nbsp; Â· &nbsp; <a href="docs/Known-issues.md">4 known failures</a> &nbsp; Â· &nbsp; Live validation pending<br>
+  <strong>Forever 1.60.1 · Preview for testers</strong> &nbsp; · &nbsp; 135 baseline checks passed &nbsp; · &nbsp; <a href="docs/Known-issues.md">4 known failures</a> &nbsp; · &nbsp; Live validation pending<br>
   <sub>After a target error during preset deletion, close and reopen the editor. The <a href="https://github.com/LML-Studio/TalonQuill/issues/1">confirmation can stay active</a>.</sub>
 </p>
 
 <p align="center">
   <strong><a href="https://github.com/LML-Studio/TalonQuill/wiki">Explore the illustrated field guide</a></strong><br>
-  <a href="https://github.com/LML-Studio/TalonQuill/releases">Releases</a> &nbsp; â—† &nbsp;
-  <a href="docs/wiki/Getting-started.md">Install</a> &nbsp; â—† &nbsp;
-  <a href="docs/wiki/Commands.md">Commands</a> &nbsp; â—† &nbsp;
-  <a href="docs/Gallery.md">Gallery</a> &nbsp; â—† &nbsp;
+  <a href="https://github.com/LML-Studio/TalonQuill/releases">Releases</a> &nbsp; ◆ &nbsp;
+  <a href="docs/wiki/Getting-started.md">Install</a> &nbsp; ◆ &nbsp;
+  <a href="docs/wiki/Commands.md">Commands</a> &nbsp; ◆ &nbsp;
+  <a href="docs/Gallery.md">Gallery</a> &nbsp; ◆ &nbsp;
   <a href="https://github.com/LML-Studio/TalonQuill/issues">Issues</a>
 </p>
 
 **Two wolves share a name. Which one just appeared?** TalonQuill puts a personal number beside each visible match. Follow the same number from your watch to its nameplate, mark the living target with a keypress and see what it dropped when the hunt is over.
 
-Interface 16001 Â· Standalone Â· Optional [Auctionator pricing](docs/wiki/Loot-report.md) Â· [Release notes](CHANGELOG.md)
+Interface 16001 · Standalone · Optional [Auctionator pricing](docs/wiki/Loot-report.md) · [Release notes](CHANGELOG.md)
 
 ## Your first hunt
 
 1. **Install** the [Talonquill folder](Talonquill) in `_forever_/Interface/AddOns/`. Check for `Talonquill/Talonquill.toc`. [ZIP and upgrade instructions](docs/wiki/Getting-started.md) cover backups. There is no automatic import.
-2. **Pick your enemies.** Enable enemy nameplates, enter `/talonquill edit` and save up to five exact names. Use **Target** beside a slot to copy a living enemyâ€™s name in your client language.
-3. **Bind a key** under **Options â†’ Keybindings â†’ Talonquill** or click a seal. Follow its label on each press. **Find** searches, **Mark** requests an available raid icon and **Next** seeks another match.
+2. **Pick your enemies.** Enable enemy nameplates, enter `/talonquill edit` and save up to five exact names. Use **Target** beside a slot to copy a living enemy’s name in your client language.
+3. **Bind a key** under **Options → Keybindings → Talonquill** or click a seal. Follow its label on each press. **Find** searches, **Mark** requests an available raid icon and **Next** seeks another match.
 
 <p align="center">
   <a href="docs/wiki/Hunting.md"><img src="docs/images/guide-1.png" width="49%" alt="Simulated Watch with two Timber Wolves identified by distinct personal numbers"></a>
@@ -35,14 +35,14 @@ Interface 16001 Â· Standalone Â· Optional [Auctionator pricing](docs/wiki/Lo
 </p>
 
 <p align="center">
-  <a href="docs/wiki/Hunting.md">Watch</a> &nbsp; â—† &nbsp; <a href="docs/wiki/Views.md">Views</a> &nbsp; â—† &nbsp; <a href="docs/wiki/Presets.md">Presets</a> &nbsp; â—† &nbsp; <a href="docs/wiki/Alerts.md">Alerts</a>
+  <a href="docs/wiki/Hunting.md">Watch</a> &nbsp; ◆ &nbsp; <a href="docs/wiki/Views.md">Views</a> &nbsp; ◆ &nbsp; <a href="docs/wiki/Presets.md">Presets</a> &nbsp; ◆ &nbsp; <a href="docs/wiki/Alerts.md">Alerts</a>
 </p>
 
 *Select a panel for its guide. All interface illustrations are offline simulations with sample data and illustrative keys. Item icons are placeholders.*
 
-**On the move** Â· Change presets without rebinding. Click the four diamonds to cycle views, right-click to go back or Shift-click for the ledger. Try `/talonquill test` for a five-second sound check.
+**On the move** · Change presets without rebinding. Click the four diamonds to cycle views, right-click to go back or Shift-click for the ledger. Try `/talonquill test` for a five-second sound check.
 
-**In combat** Â· A slot searches by name. **Next enemy** cycles through nearby enemies. Shared marking waits until combat ends and requires permission. WoW can briefly select a corpse during a search. TalonQuill clears dead results and never requests a mark on them.
+**In combat** · A slot searches by name. **Next enemy** cycles through nearby enemies. Shared marking waits until combat ends and requires permission. WoW can briefly select a corpse during a search. TalonQuill clears dead results and never requests a mark on them.
 
 ## Which route paid off?
 
@@ -65,6 +65,6 @@ Open `/talonquill report` and click an enemy bar to trace its share of the haul.
 | [Troubleshooting](docs/wiki/Troubleshooting.md) | [Contribute](CONTRIBUTING.md) | [Known issues](docs/Known-issues.md) |
 | [Report a problem](https://github.com/LML-Studio/TalonQuill/issues/new/choose) | [Code and assets](Talonquill) | [Credits and licenses](docs/Credits.md) |
 
-[Release criteria](docs/Acceptance.md#before-leaving-preview) Â· [Verify the ZIP](docs/Release.md) Â· [Automated checks](https://github.com/LML-Studio/TalonQuill/actions/workflows/checks.yml)
+[Release criteria](docs/Acceptance.md#before-leaving-preview) · [Verify the ZIP](docs/Release.md) · [Automated checks](https://github.com/LML-Studio/TalonQuill/actions/workflows/checks.yml)
 
-<p align="center"><a href="docs/wiki/Home.md"><img src="docs/images/Talonquill-Logo-400.png" width="72" alt="Open the TalonQuill field guide"></a><br><sub>Five names per watch &nbsp; â—† &nbsp; Four views &nbsp; â—† &nbsp; One ledger per character</sub></p>
+<p align="center"><a href="docs/wiki/Home.md"><img src="docs/images/Talonquill-Logo-400.png" width="72" alt="Open the TalonQuill field guide"></a><br><sub>Five names per watch &nbsp; ◆ &nbsp; Four views &nbsp; ◆ &nbsp; One ledger per character</sub></p>
